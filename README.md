@@ -41,7 +41,7 @@ Estoy explorando:
 ---
 
 ## 📸 Vista previa
-<img src="https://user-images.githubusercontent.com/0000000/compose-app-preview.png" width="400" alt="Captura de la calculadora">
+<img src="https://github.com/andresBella96/Calculadora-de-salario-neto_Jetpack-Compose/blob/main/img/Screenshot_2025-11-03-21-22-25_1920x1080.png">
 
 *(La interfaz puede variar ligeramente según el tema del dispositivo.)*
 
@@ -51,7 +51,6 @@ Estoy explorando:
 **Andrés Bella Canet**  
 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)  
 > Explorando Kotlin, Compose y desarrollo Android desde cero 🚀  
-> [🌐 Web personal](https://tusitio.com) • [💼 LinkedIn](https://linkedin.com/in/andresbella) • [🐙 GitHub](https://github.com/andresbella)
 
 ---
 
